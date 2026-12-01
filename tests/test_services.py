@@ -6,11 +6,10 @@ from typing import TYPE_CHECKING
 from unittest.mock import AsyncMock, Mock
 
 import pytest
+from custom_components.homeconnect_ws.const import DOMAIN
 from homeassistant.exceptions import ServiceValidationError
 from homeassistant.helpers import device_registry as dr
 from homeconnect_websocket.errors import CodeResponsError
-
-from custom_components.homeconnect_ws.const import DOMAIN
 
 from . import setup_config_entry
 from .const import CONFIG_ENTRIES
